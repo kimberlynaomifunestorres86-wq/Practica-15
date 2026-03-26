@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #050a14;
+    color: white;
+}
+
+
+.hero {
+    height: 100vh;
+    background: url(../imagenes/hero.png) center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 80px;
+}
+
+.body {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, rgba(5,10,20,0.9), rgba(5,10,20,0.2));
+    left: 0;
+}
+
+.hero-content {
+    position: relative;
+}
+
+.tag {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #6fbfff;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.hero span {
+    color: #5ce1ff;
+}
+
+.description {
+    color: #aaa;
+    margin-bottom: 30px;
+}
+
+.botones {
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.primero {
+    background: #5ce1ff;
+    color: black;
+}
+
+.segundo {
+    border: 1px solid #5ce1ff;
+    color: #5ce1ff;
+}
+
+
+.categorias {
+    padding: 80px;
+}
+
+.categories h2 {
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: flex;
+    gap: 25px;
+}
+
+.card {
+    flex: 1;
+    height: 220px;
+    background-position: center;
+    border-radius: 12px;
+    position: relative;
+    display: flex;
+}
+
+.card1 {
+    background-image: url(../imagenes/card1.png);
+}
+
+.card2 {
+    background-image: url(../imagenes/card2.png);
+}
+
+.card3 {
+    background-image: url(../imagenes/card3.png);
+}
+
+
+.card before {
+    background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+}
+
+.card-content {
+    position: relative;
+    padding: 20px;
+}
+
+.card h3 {
+    margin-bottom: 5px;
+}
+
+.card p {
+    color: #ccc;
+    font-size: 14px;
+}
+
+.card a {
+    color: #5ce1ff;
+    font-size: 14px;
+}
+
+.footer {
+    padding: 80px;
+
+    background:
+        linear-gradient(120deg, rgba(10,18,36,0.9), rgba(5,10,20,0.95)),
+        url(../imagenes/card4.png);
+}
+
+.footer-contenido {
+    max-width: 500px;
+}
+
+.peripherals p {
+    margin: 15px 0;
+    color: #aaa;
+}
+
+.outline {
+    border: 1px solid white;
+    color: white;
+}
